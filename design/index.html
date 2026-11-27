@@ -31,12 +31,12 @@
   .metrics div { padding: 6px 12px 7px; border-right: 1px solid #536078; }
   .metrics b { display: block; font: 700 29px/30px var(--serif); }
   .metrics span { display: block; font-size: 11px; line-height: 13px; font-weight: 700; }
-  .clock { display: grid; grid-template-columns: 100px repeat(4, 1fr); align-items: center; min-height: 45px; border-bottom: 1px solid var(--rule); }
+  .clock { display: grid; grid-template-columns: 95px repeat(5, 1fr); align-items: center; min-height: 45px; border-bottom: 1px solid var(--rule); }
   .clock h2, .section-title, .footer strong { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
   .clock span { border-left: 1px solid var(--rule); padding-left: 10px; font-size: 12px; line-height: 16px; }
   .clock time { font-size: 14px; font-weight: 800; color: var(--teal); margin-right: 5px; }
   .regions { min-height: 35px; display: flex; justify-content: space-between; align-items: center; gap: 4px; }
-  .regions span { flex: 1; text-align: center; background: #e1ebe4; border-bottom: 2px solid #659086; padding: 3px 5px; font-size: 15px; line-height: 16px; font-weight: 800; color: #124841; white-space: nowrap; }
+  .regions span { flex: 1; text-align: center; background: #e1ebe4; border-bottom: 2px solid #659086; padding: 3px 4px; font-size: 16px; line-height: 17px; font-weight: 800; color: #124841; white-space: nowrap; }
   .regions b { margin-left: 3px; color: var(--ink); }
   .leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .lead { display: flex; flex-direction: column; min-width: 0; border-top: 3px solid currentColor; background: #ece9de; color: var(--teal); }
@@ -90,26 +90,27 @@
 <body>
 <main class="page">
   <header class="masthead">
-    <div class="brand"><b>DAYLINE</b><span>World news · Afternoon edition</span></div>
+    <div class="brand"><b>DAYLINE</b><span>World news · Full-day edition</span></div>
     <h1>Thursday 26 November 2026</h1>
-    <p class="deck">Congo’s Ebola cases pass 12,000 · Gaza hospitals report 10 killed · Thanksgiving storms cut power</p>
+    <p class="deck">Congo’s Ebola cases pass 12,000 · Gaza hospitals report 10 killed · U.S. storms flood towns</p>
   </header>
 
   <section class="metrics" aria-label="The day in numbers">
     <div><b>12,021</b><span>Confirmed Ebola cases in Congo</span></div>
     <div><b>10</b><span>Killed in Gaza, hospitals say</span></div>
-    <div><b>113</b><span>Russian drones, Ukraine says</span></div>
-    <div><b>563,000</b><span>U.S. power accounts out at 16:00 UTC</span></div>
+    <div><b>+6.07%</b><span>Brazil’s Ibovespa at the close</span></div>
+    <div><b>900,000+</b><span>U.S. customers without power late Thursday</span></div>
     <div><b>3.25%</b><span>South Korea’s new key rate</span></div>
     <div><b>77,000</b><span>U.K. annual net migration</span></div>
   </section>
 
   <section class="clock" aria-label="Timeline of events and reports">
     <h2>Thursday<br>in UTC</h2>
-    <span><time datetime="2026-11-26T02:25Z">02:25</time> AP reports Korea rate hike</span>
-    <span><time datetime="2026-11-26T07:51Z">07:51</time> Bangkok refinery fire</span>
-    <span><time datetime="2026-11-26T13:22Z">13:22</time> AP reports U.S. flooding</span>
-    <span><time datetime="2026-11-26T15:46Z">15:46</time> AP reports ECB choice</span>
+    <span><time datetime="2026-11-26T08:41Z">08:41</time> Congo Ebola tally</span>
+    <span><time datetime="2026-11-26T15:46Z">15:46</time> ECB successor</span>
+    <span><time datetime="2026-11-26T17:53Z">17:53</time> Bissau vote delay</span>
+    <span><time datetime="2026-11-26T21:34Z">21:34</time> Argentina bank law</span>
+    <span><time datetime="2026-11-26T22:55Z">22:55</time> U.S. outage tally</span>
   </section>
 
   <div class="regions" aria-label="Stories by region">
@@ -149,7 +150,7 @@
       <div class="copy">
         <div class="kicker"><span class="number">02</span> Gaza · Conflict</div>
         <h3>10 killed in Gaza</h3>
-        <p>Hospitals report four strikes and a shooting. Israel says it killed Hamas official Khaled Abu Nada.</p>
+        <p>Hospitals cite Israeli strikes and gunfire. Israel says it killed Hamas official Khaled Abu Nada.</p>
         <div class="attribution"><span class="badge">Reported</span> Hospital accounts · AP · Reuters</div>
       </div>
     </article>
@@ -165,8 +166,8 @@
       <div class="copy">
         <div class="kicker"><span class="number">03</span> United States · Weather</div>
         <h3>U.S. storms cut power</h3>
-        <p>Thanksgiving floods hit the East Coast. A winter storm sends snow and wind across the Midwest.</p>
-        <div class="attribution"><span class="badge">Reported</span> AP · Axios · PowerOutage.us</div>
+        <p>Coastal floods and Midwest snow disrupt Thanksgiving travel.</p>
+        <div class="attribution"><span class="badge">Reported</span> AP · Reuters · PowerOutage.us</div>
       </div>
     </article>
   </section>
@@ -176,8 +177,8 @@
       <!-- 04 · Ukraine · Europe -->
       <article class="card" data-region="Europe" id="story-04">
         <div class="kicker"><span class="number">04</span> Ukraine · War</div>
-        <h3>Russia fires missiles and 113 drones, Kyiv says</h3>
-        <div class="attribution"><span class="badge claim">Claim</span> Ukrinform · RBC-Ukraine</div>
+        <h3>Kyiv reports seven hurt after missile strikes</h3>
+        <div class="attribution"><span class="badge official">Official</span> ArmyInform · Kyiv Independent</div>
       </article>
 
       <!-- 05 · South Korea · East Asia -->
@@ -194,25 +195,25 @@
         <div class="attribution"><span class="badge official">Official</span> Reuters · The Standard</div>
       </article>
 
-      <!-- 07 · Myanmar · SE Asia -->
-      <article class="card" data-region="SE Asia" id="story-07">
-        <div class="kicker"><span class="number">07</span> Myanmar · Rohingya</div>
-        <h3>President rejects full compliance with ICJ orders</h3>
-        <div class="attribution"><span class="badge official">Official</span> Reuters · Eleven Media</div>
+      <!-- 07 · Kuwait · Middle East -->
+      <article class="card" data-region="Middle East" id="story-07">
+        <div class="kicker"><span class="number">07</span> Kuwait · Conflict</div>
+        <h3>Two Italian technicians die in Kuwait drone attack</h3>
+        <div class="attribution"><span class="badge official">Official</span> Italy Foreign Ministry · AP · Reuters</div>
       </article>
 
-      <!-- 08 · Saudi Arabia · Middle East -->
+      <!-- 08 · Iran and Oman · Middle East -->
       <article class="card" data-region="Middle East" id="story-08">
-        <div class="kicker"><span class="number">08</span> Saudi Arabia · Security</div>
-        <h3>Coalition says two Houthi missiles downed near Riyadh</h3>
-        <div class="attribution"><span class="badge claim">Claim</span> Anadolu · Asharq Al-Awsat</div>
+        <div class="kicker"><span class="number">08</span> Strait of Hormuz · Shipping</div>
+        <h3>Iran’s Guards say two tankers hit mines near Oman</h3>
+        <div class="attribution"><span class="badge claim">Claim</span> IRGC via Reuters · UKMTO review</div>
       </article>
 
       <!-- 09 · Indonesia · SE Asia -->
       <article class="card" data-region="SE Asia" id="story-09">
         <div class="kicker"><span class="number">09</span> Indonesia · Rescue</div>
-        <h3>Rescuers search for miners in West Java flood</h3>
-        <div class="attribution"><span class="badge">Reported</span> AP · Reuters</div>
+        <h3>Heavy rain halts search for West Java miners</h3>
+        <div class="attribution"><span class="badge">Reported</span> Reuters · Detik</div>
       </article>
 
       <!-- 10 · Spain · Europe -->
@@ -222,11 +223,11 @@
         <div class="attribution"><span class="badge official">Official</span> RTVE · Noudiari</div>
       </article>
 
-      <!-- 11 · Hong Kong · East Asia -->
-      <article class="card" data-region="East Asia" id="story-11">
-        <div class="kicker"><span class="number">11</span> Hong Kong · Remembrance</div>
-        <h3>Tai Po mourns 168 fire victims one year on</h3>
-        <div class="attribution"><span class="badge">Reported</span> AP · South China Morning Post</div>
+      <!-- 11 · Guinea-Bissau · Africa -->
+      <article class="card" data-region="Africa" id="story-11">
+        <div class="kicker"><span class="number">11</span> Guinea-Bissau · Elections</div>
+        <h3>Military government delays elections until 2028</h3>
+        <div class="attribution"><span class="badge official">Official</span> Presidential decree · AP · Al Jazeera</div>
       </article>
 
       <!-- 12 · Thailand · SE Asia -->
@@ -245,13 +246,14 @@
         <g class="pin"><line x1="148" y1="47" x2="143" y2="36"/><circle cx="143" cy="36" r="8"/><text x="143" y="36">02</text></g>
         <g class="pin"><line x1="53" y1="39" x2="65" y2="49"/><circle cx="65" cy="49" r="8"/><text x="65" y="49">03</text></g>
         <g class="pin"><line x1="147" y1="30" x2="152" y2="17"/><circle cx="152" cy="17" r="8"/><text x="152" y="17">04</text></g>
+        <g class="pin"><line x1="155" y1="47" x2="169" y2="43"/><circle cx="169" cy="43" r="8"/><text x="169" y="43">07</text></g>
         <g class="pin"><line x1="205" y1="71" x2="221" y2="67"/><circle cx="221" cy="67" r="8"/><text x="221" y="67">09</text></g>
         <g class="pin"><line x1="124" y1="36" x2="106" y2="30"/><circle cx="106" cy="30" r="8"/><text x="106" y="30">10</text></g>
-        <g class="pin"><line x1="205" y1="48" x2="223" y2="42"/><circle cx="223" cy="42" r="8"/><text x="223" y="42">11</text></g>
+        <g class="pin"><line x1="114" y1="57" x2="103" y2="69"/><circle cx="103" cy="69" r="8"/><text x="103" y="69">11</text></g>
         <g class="pin"><line x1="194" y1="60" x2="185" y2="73"/><circle cx="185" cy="73" r="8"/><text x="185" y="73">12</text></g>
         <g class="pin"><line x1="229" y1="98" x2="215" y2="103"/><circle cx="215" cy="103" r="8"/><text x="215" y="103">23</text></g>
-        <g class="pin"><line x1="59" y1="67" x2="42" y2="76"/><circle cx="42" cy="76" r="8"/><text x="42" y="76">32</text></g>
-        <g class="pin"><line x1="33" y1="31" x2="16" y2="42"/><circle cx="16" cy="42" r="8"/><text x="16" y="42">39</text></g>
+        <g class="pin"><line x1="69" y1="93" x2="84" y2="100"/><circle cx="84" cy="100" r="8"/><text x="84" y="100">32</text></g>
+        <g class="pin"><line x1="47" y1="36" x2="32" y2="29"/><circle cx="32" cy="29" r="8"/><text x="32" y="29">39</text></g>
       </svg>
       <figcaption>Pins match numbered stories.</figcaption>
     </figure>
@@ -272,15 +274,15 @@
       </li>
       <!-- 15 · Germany · Europe -->
       <li class="brief" data-region="Europe" id="story-15">
-        <span class="number">15</span><span><b>Germany</b> · Consumer confidence edges up to −30.2.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">15</span><span><b>Germany</b> · Two arrested over alleged Cologne synagogue plot.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 16 · UAE · Middle East -->
+      <!-- 16 · Saudi Arabia · Middle East -->
       <li class="brief" data-region="Middle East" id="story-16">
-        <span class="number">16</span><span><b>UAE</b> · Blast near tanker west of Dubai. Crew safe.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">16</span><span><b>Saudi Arabia</b> · Coalition says it shot down two Houthi missiles.</span><span class="mark c" aria-label="Claim">C</span>
       </li>
       <!-- 17 · United States · North America -->
       <li class="brief" data-region="North America" id="story-17">
-        <span class="number">17</span><span><b>U.S.</b> · Trump–Rutte statement focuses on Ukraine and Iran.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">17</span><span><b>U.S.</b> · Trump demands a probe of pre-election GDP figures.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 18 · China · East Asia -->
       <li class="brief" data-region="East Asia" id="story-18">
@@ -290,25 +292,25 @@
       <li class="brief" data-region="SE Asia" id="story-19">
         <span class="number">19</span><span><b>Singapore</b> · Government rejects U.S. tariff findings.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 20 · Japan · East Asia -->
+      <!-- 20 · South Korea · East Asia -->
       <li class="brief" data-region="East Asia" id="story-20">
-        <span class="number">20</span><span><b>Japan</b> · Opposition seeks to censure education minister.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">20</span><span><b>South Korea</b> · Seoul expects its 15% U.S. tariff cap to hold.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 21 · South Korea · East Asia -->
       <li class="brief" data-region="East Asia" id="story-21">
         <span class="number">21</span><span><b>South Korea</b> · Top court upholds Yoon perjury acquittal.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 22 · South Korea · East Asia -->
+      <!-- 22 · Hong Kong · East Asia -->
       <li class="brief" data-region="East Asia" id="story-22">
-        <span class="number">22</span><span><b>South Korea</b> · Unification nominee calls for pragmatism.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">22</span><span><b>Hong Kong</b> · Tai Po mourns 168 fire victims one year on.</span><span class="mark">R</span>
       </li>
       <!-- 23 · Australia · Oceania -->
       <li class="brief" data-region="Oceania" id="story-23">
-        <span class="number">23</span><span><b>Australia</b> · Tasmania opens aid after Flinders Island fire.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">23</span><span><b>Australia</b> · Flinders Island bushfire damages or destroys six homes.</span><span class="mark">R</span>
       </li>
-      <!-- 24 · Australia · Oceania -->
+      <!-- 24 · New Zealand · Oceania -->
       <li class="brief" data-region="Oceania" id="story-24">
-        <span class="number">24</span><span><b>Australia</b> · Virgin ground staff strike at four airports.</span><span class="mark">R</span>
+        <span class="number">24</span><span><b>New Zealand</b> · Consumer confidence rises to 100.2.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 25 · Nigeria · Africa -->
       <li class="brief" data-region="Africa" id="story-25">
@@ -316,7 +318,7 @@
       </li>
       <!-- 26 · Brazil · Latin America -->
       <li class="brief" data-region="Latin America" id="story-26">
-        <span class="number">26</span><span><b>Brazil</b> · November’s inflation preview slows to 0.22%.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">26</span><span><b>Brazil</b> · Ibovespa jumps 6.07% after a softer inflation reading.</span><span class="mark">R</span>
       </li>
       <!-- 27 · India · South Asia -->
       <li class="brief" data-region="South Asia" id="story-27">
@@ -326,21 +328,21 @@
       <li class="brief" data-region="East Asia" id="story-28">
         <span class="number">28</span><span><b>Japan</b> · Coast guard warns Chinese ships near disputed isles.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 29 · Taiwan · East Asia -->
-      <li class="brief" data-region="East Asia" id="story-29">
-        <span class="number">29</span><span><b>Taiwan</b> · Taipei details proposed 15% U.S. tariff cap.</span><span class="mark o" aria-label="Official">O</span>
+      <!-- 29 · Myanmar · SE Asia -->
+      <li class="brief" data-region="SE Asia" id="story-29">
+        <span class="number">29</span><span><b>Myanmar</b> · President rejects full compliance with ICJ orders.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 30 · World · Markets -->
       <li class="brief" data-region="World" id="story-30">
-        <span class="number">30</span><span><b>World</b> · Asian and European stocks rise. Wall St. closed.</span><span class="mark">R</span>
+        <span class="number">30</span><span><b>World</b> · Asia rallies, Europe closes higher, U.S. markets shut.</span><span class="mark">R</span>
       </li>
       <!-- 31 · Australia · Oceania -->
       <li class="brief" data-region="Oceania" id="story-31">
         <span class="number">31</span><span><b>Australia</b> · Emissions fall 1.3%, short of pace for 2035 goal.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 32 · Colombia · Latin America -->
+      <!-- 32 · Argentina · Latin America -->
       <li class="brief" data-region="Latin America" id="story-32">
-        <span class="number">32</span><span><b>Colombia</b> · Seismic agency records M3.9 quake in Chocó.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">32</span><span><b>Argentina</b> · Congress bars central bank from financing Treasury.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 33 · Nvidia · SE Asia -->
       <li class="brief" data-region="SE Asia" id="story-33">
@@ -352,11 +354,11 @@
       </li>
       <!-- 35 · European Union · Europe -->
       <li class="brief" data-region="Europe" id="story-35">
-        <span class="number">35</span><span><b>EU</b> · Summit weighs Ukraine loan amid budget splits.</span><span class="mark">R</span>
+        <span class="number">35</span><span><b>EU</b> · Leaders remain split on budget and $49bn Ukraine loan.</span><span class="mark">R</span>
       </li>
-      <!-- 36 · World · Markets -->
-      <li class="brief" data-region="World" id="story-36">
-        <span class="number">36</span><span><b>World</b> · Gold steadies after Wednesday’s 15-month low.</span><span class="mark">R</span>
+      <!-- 36 · Georgia · Europe -->
+      <li class="brief" data-region="Europe" id="story-36">
+        <span class="number">36</span><span><b>Georgia</b> · Beşiktaş–Hapoel game paused after police clash with fans.</span><span class="mark">R</span>
       </li>
       <!-- 37 · Australia · Oceania -->
       <li class="brief" data-region="Oceania" id="story-37">
@@ -368,11 +370,11 @@
       </li>
       <!-- 39 · United States · North America -->
       <li class="brief" data-region="North America" id="story-39">
-        <span class="number">39</span><span><b>U.S.</b> · Portland beats Spurs 116–111 in NBA Cup play.</span><span class="mark o" aria-label="Official">O</span>
+        <span class="number">39</span><span><b>U.S.</b> · Bears beat Lions 39–35 on a TD with 3 seconds left.</span><span class="mark o" aria-label="Official">O</span>
       </li>
-      <!-- 40 · United States · North America -->
-      <li class="brief" data-region="North America" id="story-40">
-        <span class="number">40</span><span><b>U.S.</b> · Miami ground stop follows cargo-jet runway overrun.</span><span class="mark o" aria-label="Official">O</span>
+      <!-- 40 · Argentina · Latin America -->
+      <li class="brief" data-region="Latin America" id="story-40">
+        <span class="number">40</span><span><b>Argentina</b> · Senate backs suspending 2027 primaries.</span><span class="mark o" aria-label="Official">O</span>
       </li>
       <!-- 41 · Bangladesh · South Asia -->
       <li class="brief" data-region="South Asia" id="story-41">
@@ -388,7 +390,7 @@
       </li>
       <!-- 44 · Ukraine · Europe -->
       <li class="brief" data-region="Europe" id="story-44">
-        <span class="number">44</span><span><b>Ukraine</b> · Zelenskyy warns Russia is preparing a grid attack.</span><span class="mark c" aria-label="Claim">C</span>
+        <span class="number">44</span><span><b>Ukraine</b> · Kyiv says Russian strikes hit two Odesa grain ships.</span><span class="mark c" aria-label="Claim">C</span>
       </li>
       <!-- 45 · Chile · Latin America -->
       <li class="brief" data-region="Latin America" id="story-45">
@@ -400,9 +402,9 @@
   <footer>
     <div class="footer">
       <p class="how"><strong>How sure?</strong><br>O / Official record · R / Reported by news outlets · C / One side’s claim</p>
-      <p class="check"><strong>Date check</strong><br>Left out · Nov 25: Macy’s delay, U.S. tariff proposal, Cairo tanker fire, Hera’s asteroid images.</p>
+      <p class="check"><strong>Date check</strong><br>Nov 25: Macy’s delay, U.S. tariff plan, Cairo tanker fire, Hera images, Trump–Rutte meeting.</p>
     </div>
-    <div class="edition"><span>Reporting through <time datetime="2026-11-26T16:22Z">16:22 UTC</time></span><span>26 NOVEMBER 2026 · WORLD</span></div>
+    <div class="edition"><span>Reporting through <time datetime="2026-11-26T23:59Z">23:59 UTC</time></span><span>26 NOVEMBER 2026 · WORLD</span></div>
   </footer>
 </main>
 <script>
